@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+//import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
@@ -23,7 +23,7 @@ function AppContent() {
   }
 
   return (
-    <Router>
+    <Router basename='/inventory-frontend'>
       <div className="app">
         {user && <Navbar />}
         <div className={user ? "main-content" : "full-content"}>
